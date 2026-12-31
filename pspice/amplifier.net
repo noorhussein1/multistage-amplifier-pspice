@@ -1,0 +1,24 @@
+* Three-stage NMOS amplifier
+R_R3         N55187 N54847  38k TC=0,0 
+M_M1         N55479 N55479 0 0 MbreakN           
+R_R13         0 N55191  4.8k TC=0,0 
+R_R21         VIN- N54847  29k TC=0,0 
+R_R5         0 N551670  2.1k TC=0,0 
+R_R1         N55479 N54847  20k TC=0,0 
+M_M6         VOUT N55025 N55191 N55191 MbreakN           
+R_R19         0 N55069  10k TC=0,0 
+R_R2         N55181 N54847  38k TC=0,0 
+M_M2         N55413 N55479 0 0 MbreakN           
+C_C11         VOUT N54847  1.6p  TC=0,0 
+M_M3         N55181 N55069 N55413 N55413 Mbreakn           
+M_M4         N55187 VIN- N55413 N55413 Mbreakn           
+R_R20         N54847 N55069  29k TC=0,0 
+V_V3         VIN+ 0 DC 0Vdc AC 1Vac 
+V_V2         N54847 0 5Vdc
+C_C10         N55025 N54847  5.6p  TC=0,0 
+M_M5         N55025 N55187 N551670 N551670 Mbreakn           
+R_R22         VIN- 0  10k TC=0,0 
+R_R12         VOUT N54847  11k TC=0,0 
+C_C8         VIN+ N55069  2.105n  TC=0,0 
+C_C9         0 VIN-  2.65n  TC=0,0 
+R_R4         N55025 N54847  30k TC=0,0 
